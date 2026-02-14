@@ -1,0 +1,28 @@
+--- Incident Report (2026-02-14 19:20:10) ---
+
+2026-02-14 09:12:10 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:15 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:18 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:15:44 CRITICAL Possible brute force attack detected from IP 192.168.1.20
+
+--- Incident Report (2026-02-14 19:27:33.870015) ---
+2026-02-14 09:12:10 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:10 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:15 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:15 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:18 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:18 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:13:01 WARNING Multiple failed login attempts detected from 192.168.1.20
+2026-02-14 09:15:44 CRITICAL Possible brute force attack detected from IP 192.168.1.20
+2026-02-14 09:15:44 CRITICAL Possible brute force attack detected from IP 192.168.1.20
+
+--- Incident Report (2026-02-14 19:33:03.693311) ---
+2026-02-14 09:12:10 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:10 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:15 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:15 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:18 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:18 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:13:01 WARNING Multiple failed login attempts detected from 192.168.1.20
+2026-02-14 09:15:44 CRITICAL Possible brute force attack detected from IP 192.168.1.20
+2026-02-14 09:15:44 CRITICAL Possible brute force attack detected from IP 192.168.1.20

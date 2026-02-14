@@ -1,0 +1,8 @@
+2026-02-14 09:10:22 INFO User login successful: siddharth from 192.168.1.5
+2026-02-14 09:12:10 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:15 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:12:18 ERROR Failed login attempt for user admin from 192.168.1.20
+2026-02-14 09:13:01 WARNING Multiple failed login attempts detected from 192.168.1.20
+2026-02-14 09:14:33 INFO File accessed: confidential.pdf by siddharth
+2026-02-14 09:15:44 CRITICAL Possible brute force attack detected from IP 192.168.1.20
+2026-02-14 09:17:12 INFO User logout successful: siddharth
